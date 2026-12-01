@@ -15,7 +15,9 @@ Read the [UltiPro UKG Pro integration documentation](https://docs.nimsuite.com/e
 - Locations
 - Org Levels
 - Person Details
-
+- Employee Employment Details
+- Class Names
+- Custom Field Data
 
 ## Actions
 N/A
