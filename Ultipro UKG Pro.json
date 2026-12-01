@@ -456,6 +456,7 @@
 					"salaryEffectiveDate": "string*",
 					"unionLocalCode": "string*",
 					"unionNationalCode": "string*"
+                    
                 }
             },
 			"locations": {
@@ -631,6 +632,89 @@
                     "nationalId": "string",
                     "nationalIdCountry": "string",
                     "ssnIsSuppressed": "boolean"
+                }
+            },
+			"class_names": {
+                "operations": {
+                    "class_names_get": {
+                        "method": "get",
+                        "call": {
+                            "mode": "constant",
+                            "values": [
+                                {
+                                    "className": "Address"
+                                },
+								{
+                                    "className": "Person"
+                                },
+								{
+                                    "className": "Employee"
+                                },
+								{
+                                    "className": "PhoneNumber"
+                                },
+								{
+                                    "className": "Employment"
+                                },
+								{
+                                    "className": "Location"
+                                },
+								{
+                                    "className": "Job"
+                                },
+								{
+                                    "className": "OrgLevel1"
+                                },
+								{
+                                    "className": "OrgLevel2"
+                                },
+								{
+                                    "className": "OrgLevel3"
+                                },
+								{
+                                    "className": "OrgLevel4"
+                                },
+								{
+                                    "className": "InternationalEmployee"
+                                },
+								{
+                                    "className": "Contacts"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "key": "className",
+                "resources": {
+                    "className": "string*"
+                }
+            },
+			"custom_field_data": {
+                "operations": {
+                    "custom_field_dataList": {
+                        "method": "get",
+                        "call": {
+							"mode": "iteration",
+                            "table": "class_names",
+                            "iterator": "className",
+                            "path": "/personnel/v2/platform-configuration-fields/class-name/{iterator}"
+                        },
+                        "processing_options": {
+                            "output_field": null
+                        }
+                    }
+                },
+                "key": "keyValue",
+                "resources": {
+                    "className": "string*",
+					"keyName": "string*",
+					"keyValue": "string*",
+					"fieldRows": [
+						{
+							"fieldName": "string*",
+							"fieldValue": "string*"
+						}
+					]
                 }
             }
         }
